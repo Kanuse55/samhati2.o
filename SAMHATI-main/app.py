@@ -13,7 +13,7 @@ st.set_page_config(page_title="SAMHATI", page_icon="🏥", layout="wide")
 # --- TOKEN MANAGEMENT ---
 
 # PASTE YOUR TOKEN DIRECTLY HERE FOR TESTING
-GITHUB_TOKEN = "token"
+GITHUB_TOKEN = st.secrets["GITHUB_TOKEN"]
 
 # --- CSS STYLING (EXACTLY AS PROVIDED) ---
 st.markdown("""
