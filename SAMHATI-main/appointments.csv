@@ -1,0 +1,5 @@
+id,patient,doctor,condition,status,timestamp
+1,kanuse,Dr. Alex,Consultation: Dermatology,Pending,2025-11-25 00:24
+2,kanuse,Dr. Alex,Consultation: Dermatology,Pending,2025-11-25 00:26
+3,kanuse,Dr. Smith,Consultation: General Medicine,Rejected,2025-11-25 00:39
+4,kanuse,Dr. Smith,Consultation: General Medicine,Pending,2025-11-25 00:49
